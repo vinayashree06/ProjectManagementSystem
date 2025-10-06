@@ -1,0 +1,14 @@
+# Ignore IDE and workspace files
+/shelf/
+/workspace.xml
+
+# Ignore JSON files
+*.json
+
+# Ignore node_modules and build artifacts
+node_modules/
+frontend/node_modules/
+**/node_modules/
+target/
+build/
+out/
